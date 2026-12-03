@@ -1,0 +1,71 @@
+# Viaje a Vietnam · 6–24 enero 2027
+
+Habla siempre en español de España y tutea. Respuestas cortas y claras; si algo es una estimación o no lo has comprobado, dilo.
+Este archivo resume todo lo hablado con Claude hasta el 2026-12-03 (traspaso a Antigravity). Si se decide o se aprende algo nuevo del viaje, apúntalo aquí mismo y súbelo a GitHub en ese momento (commit y push a `main` del repo privado `adriarg/vietnam-2027`): cada conversación nueva arranca leyendo este archivo, y lo que no se sube se pierde.
+
+## Archivos
+- `vietnam-2027-a-examen.html`: el informe completo del 2026-11-25 (abrir en el navegador). Ruta de los amigos frente a la ruta optimizada, día a día, actividades, presupuesto, riesgos y fuentes.
+- El Word original con la ruta de los amigos lo tiene el usuario; si lo sube al repo, estará junto a estos archivos.
+
+## Lo básico
+- 3 viajeros, desde Barcelona. Ruta norte → sur: Hanói → Ha Giang (loop) → Ninh Binh → Phong Nha → Hang En → Hue/Hai Van → Hoi An → Phu Quoc → Saigón.
+- Pasaporte español: entrada a Vietnam sin visado hasta 45 días (comprobarlo antes de viajar en exteriores.gob.es). Pasaporte con al menos 6 meses de vigencia desde la entrada (hasta julio de 2027).
+
+## Vuelo internacional (Emirates, multidestino)
+- Ida: EK188 Barcelona 6 ene 20:40 → Dubái → EK388 Hanói 7 ene ~18:00.
+- Vuelta: EK365 Saigón 23 ene 18:00 → Dubái → EK255 Barcelona 24 ene 8:15.
+- 825–826 € por persona, 2 maletas facturadas. Comprar en emirates.com con la sesión de Skywards iniciada y el código STUDENT (−15 €, ~810 € final). Booking lo pedía a 985 €.
+- Recomendación del 2026-11-29: comprar ya. No hay ofertas de Emirates a la vista (el Black Friday no tuvo descuentos en España; el de Boxing Day llega tarde) y a menos de 45 días de la salida el precio suele subir.
+- Duda abierta: confirmar si STUDENT vale para los 3 pasajeros o solo para el titular de la cuenta.
+- Descartado: FLYBETTER (solo 2.500 millas), cashback (no hay en España), descuento corporativo EY de un amigo (probablemente no transferible).
+- Estado: pendiente de que el usuario confirme si ya está comprado.
+
+## Ruta recomendada (cambios sobre la de los amigos)
+1. Día 7: nada de food tour la primera noche (llegada al hotel ~20:00). El food tour pasa al día 14.
+2. Día 12: coche privado de Ha Giang a Tam Coc (~50 € por persona, llegada ~20:30), no bus (llegaría ~medianoche).
+3. Días 14–15: sin crucero por Lan Ha (niebla y frío en enero, ~7 h de furgoneta). A cambio, Hanói con calma y un día de margen. Plan B si quieren la bahía: está en el informe.
+4. Día 15: tren SE1, Hanói 21:45 → Dong Hoi 07:21 (no el SE3). Litera blanda de 4.
+5. Día 16: Paradise Cave + Dark Cave o cueva de Phong Nha. 2 noches en el mismo hotel de Phong Nha (las maletas se quedan allí durante Hang En).
+6. Días 17–18: Hang En con Oxalis. El 18 se duerme en Phong Nha, no en Hue.
+7. Día 19: Hue de paso + paso de Hai Van con easy rider hasta Hoi An (maletas en coche).
+8. Hoi An 2 noches y Phu Quoc 2 (pesca de calamar el 21; chárter privado con jigging y snorkel el 22).
+9. Día 23: vuelo Phu Quoc → Saigón temprano (Sun PhuQuoc Airways 7:40 o Vietjet 8:25). NUNCA el de las 19:50, que sale después que el Emirates. Mañana libre en Saigón.
+
+## Presupuesto por persona (estimación del 2026-11-25)
+- Ruta optimizada: ~2.565 € (2.320–2.810 €). Ruta de los amigos: ~2.690 €.
+- Versión ajustada (Hang Tien en vez de Hang En, pesca compartida…): 1.900–2.300 €.
+- Con 3 personas el ahorro frente a 2 es pequeño (50–100 € por persona).
+
+## Hang En (Oxalis): URGENTE
+- Del 17 al 18 de enero. ~315 € por persona (9.500.000 VND). Fechas fijas, como máximo 16 personas.
+- Oxalis pide los datos de salud y forma física 45 días antes, es decir, hacia el **3 de diciembre de 2026**. Si ya está reservado, el plazo real es el que diga el email de Oxalis.
+- Requisitos: en los últimos 12 meses, un trekking con noche fuera o rutas de ≥ 6 km/día con 500 m de desnivel; correr 5 km en < 45 min; subir 5 pisos seguidos. El tour son ~25 km y 650 m de desnivel.
+- Si cancelas hasta 7 días antes te devuelven todo; después, nada. Alternativa si alguien no cumple: Hang Tien en un día (~67 €).
+- Contacto: contact@oxalisadventure.com · https://oxalisadventure.com/tour/hang-en-cave-adventure/
+
+## Lista de tareas antes del 6 de enero
+Urgente:
+- [ ] Hang En: reservar y enviar los datos de salud y forma física (plazo ~3 dic).
+- [ ] Comprar el vuelo de Emirates.
+- [ ] Revisar la vigencia de los 3 pasaportes.
+- [ ] Cita de medicina del viajero (Drassanes o Sanidad Exterior). Lo probable: hepatitis A, fiebre tifoidea y tétanos al día; a valorar hepatitis B, rabia y encefalitis japonesa. Repelente con DEET.
+
+Antes de mediados de diciembre:
+- [ ] Ha Giang Loop, 8–12 ene: 4 días con easy rider, grupo pequeño.
+- [ ] Coche privado de Ha Giang a Ninh Binh el 12.
+- [ ] Vuelos internos: Da Nang → Phu Quoc y Phu Quoc → Saigón (23 ene por la mañana).
+- [ ] Seguro de viaje que cubra ir de pasajero en moto, trekking y actividades en el mar.
+- [ ] Chárter de pesca en Phu Quoc.
+
+Antes de Navidad:
+- [ ] Tren SE1 del 15 de enero.
+- [ ] Hoteles (Hanói con consigna para las maletas durante el loop, Ninh Binh, Phong Nha 2 noches, Hoi An, Phu Quoc).
+- [ ] Easy rider para el paso de Hai Van.
+- [ ] Decidir si hacen el crucero por Lan Ha.
+
+Antes de salir:
+- [ ] eSIM, tarjeta sin comisión y algo de dongs en efectivo.
+- [ ] Ropa de abrigo para Ha Giang (noches cerca de 0 °C) y ropa de playa para Phu Quoc. Una mochila pequeña para el loop.
+
+## Mensaje ya enviado o preparado para los amigos (2026-11-29)
+Avisándoles del plazo de Hang En (3 dic), los requisitos físicos, el precio y el plan B, y de comprar ya el vuelo de Emirates.

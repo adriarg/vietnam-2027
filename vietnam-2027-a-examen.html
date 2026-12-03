@@ -1,0 +1,544 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Vietnam 2027 a examen</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: cuaderno de ruta. Columna de lectura de ~720px; las tablas comparativas se abren a ~1040px. */
+:root {
+  --bg: #f3f6f4;
+  --surface: #ffffff;
+  --ink: #14221d;
+  --muted: #586862;
+  --line: #d6dfda;
+  --jade: #0b7563;
+  --jade-soft: #dfeee9;
+  --lantern: #9a5d00;
+  --lantern-mark: #d08a12;
+  --lantern-soft: #fbefd6;
+  --risk: #b03b28;
+  --risk-soft: #f7e2dc;
+  --ok: #2c7a3a;
+  --ok-soft: #e2f1e3;
+  --grey-soft: #e9eeeb;
+  --f-display: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Be Vietnam Pro", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d1412; --surface: #151f1c; --ink: #e2ebe7; --muted: #98aaa3; --line: #2a3733;
+    --jade: #4fc6ae; --jade-soft: #163430; --lantern: #f2b545; --lantern-mark: #f2b545; --lantern-soft: #362a10;
+    --risk: #f2826b; --risk-soft: #3a1d17; --ok: #7fcb8c; --ok-soft: #183220; --grey-soft: #1e2926;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0d1412; --surface: #151f1c; --ink: #e2ebe7; --muted: #98aaa3; --line: #2a3733;
+  --jade: #4fc6ae; --jade-soft: #163430; --lantern: #f2b545; --lantern-mark: #f2b545; --lantern-soft: #362a10;
+  --risk: #f2826b; --risk-soft: #3a1d17; --ok: #7fcb8c; --ok-soft: #183220; --grey-soft: #1e2926;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink);
+  font: 400 16px/1.6 var(--f-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 1040px; margin: 0 auto; padding-block: 40px 72px; display: grid; gap: 64px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; }
+h1 { font-weight: 800; font-size: clamp(2.1rem, 6vw, 3.4rem); line-height: 1.04; letter-spacing: -0.025em; }
+h2 { font-weight: 700; font-size: clamp(1.4rem, 3.2vw, 1.85rem); line-height: 1.15; letter-spacing: -0.01em; }
+h3 { font-weight: 700; font-size: 1.08rem; line-height: 1.3; }
+p { margin: 0; }
+a { color: var(--jade); }
+a:focus-visible { outline: 2px solid var(--jade); outline-offset: 2px; border-radius: 3px; }
+.num { font-variant-numeric: tabular-nums; }
+.eyebrow { font: 500 .74rem/1.4 var(--f-mono); letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 1.12rem; color: var(--muted); max-width: 62ch; }
+section { display: grid; gap: 20px; min-width: 0; }
+.sec-head { display: grid; gap: 8px; max-width: 720px; }
+.sec-head p { color: var(--muted); }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 32px; align-items: end; }
+.hero-text { display: grid; gap: 16px; min-width: 0; }
+.route { font: 500 .82rem/1.7 var(--f-mono); color: var(--jade); word-spacing: .1em; }
+.verdict { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: grid; gap: 10px; }
+.score { font: 800 3.4rem/1 var(--f-display); color: var(--jade); letter-spacing: -0.03em; }
+.score small { font-size: 1.3rem; color: var(--muted); font-weight: 600; }
+.verdict p { font-size: .98rem; }
+.verdict .sub { color: var(--muted); font-size: .9rem; }
+
+.figures { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.fig { border-top: 3px solid var(--jade); padding-top: 12px; display: grid; gap: 4px; align-content: start; }
+.fig.warn { border-top-color: var(--risk); }
+.fig b { font: 700 1.7rem/1.1 var(--f-display); font-variant-numeric: tabular-nums; }
+.fig span { font-size: .86rem; color: var(--muted); line-height: 1.45; }
+
+/* Three-column verdict */
+.cols3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.col { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 18px 20px; display: grid; gap: 10px; align-content: start; }
+.col h3 { display: flex; align-items: center; gap: 8px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.dot.ok { background: var(--ok); } .dot.bad { background: var(--risk); } .dot.chg { background: var(--lantern-mark); }
+.col ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; font-size: .94rem; }
+
+/* Tables */
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { font: 500 .72rem/1.3 var(--f-mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); background: var(--grey-soft); white-space: nowrap; }
+tbody tr:last-child td { border-bottom: 0; }
+td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.total td { font-weight: 700; background: var(--jade-soft); border-top: 2px solid var(--jade); }
+td .note { display: block; color: var(--muted); font-size: .84rem; margin-top: 2px; }
+.minw { min-width: 640px; }
+
+.pill { display: inline-block; font: 600 .74rem/1 var(--f-body); padding: 5px 9px; border-radius: 999px; white-space: nowrap; }
+.pill.si { background: var(--ok-soft); color: var(--ok); }
+.pill.medias { background: var(--lantern-soft); color: var(--lantern); }
+.pill.no { background: var(--grey-soft); color: var(--muted); }
+.pill.mantener { background: var(--jade-soft); color: var(--jade); }
+.pill.cambiar { background: var(--lantern-soft); color: var(--lantern); }
+.pill.anadir { background: var(--ok-soft); color: var(--ok); }
+.pill.opcional { background: var(--grey-soft); color: var(--muted); }
+.delta-up { color: var(--ok); font-weight: 700; }
+.delta-down { color: var(--lantern); font-weight: 700; }
+
+.callout { background: var(--jade-soft); border-radius: 12px; padding: 16px 18px; font-size: .95rem; max-width: 720px; }
+.callout b { color: var(--jade); }
+
+/* Nights + metrics */
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.metrics { display: grid; gap: 12px; }
+.metric { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; gap: 4px; }
+.metric .vs { font: 700 1.35rem/1.2 var(--f-display); font-variant-numeric: tabular-nums; }
+.metric .vs i { font-style: normal; color: var(--muted); font-weight: 500; padding: 0 6px; }
+.metric .vs em { font-style: normal; color: var(--jade); }
+.metric span { color: var(--muted); font-size: .88rem; }
+
+/* Day by day */
+.days { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.day { display: grid; grid-template-columns: 104px minmax(0, 1fr) minmax(0, 1fr); gap: 0 18px; padding: 14px 16px; border-bottom: 1px solid var(--line); font-size: .92rem; }
+.day:last-child { border-bottom: 0; }
+.day.head { background: var(--grey-soft); font: 500 .72rem/1.3 var(--f-mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); padding-block: 10px; }
+.day .date { font: 500 .84rem/1.5 var(--f-mono); color: var(--muted); }
+.day .date b { display: block; color: var(--ink); font-family: var(--f-display); font-size: 1rem; }
+.day .who { display: none; font: 500 .7rem/1.3 var(--f-mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+.day.chg .mine { background: var(--lantern-soft); border-radius: 8px; padding: 8px 10px; margin: -8px 0; box-shadow: inset 3px 0 0 var(--lantern-mark); }
+.day.same .mine { color: var(--muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: .86rem; color: var(--muted); align-items: center; }
+.swatch { display: inline-block; width: 14px; height: 14px; border-radius: 4px; background: var(--lantern-soft); box-shadow: inset 3px 0 0 var(--lantern-mark); vertical-align: -2px; margin-right: 6px; }
+
+/* Change cards */
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; display: grid; gap: 8px; align-content: start; }
+.card .tag { font: 500 .74rem/1.3 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--lantern); }
+.card p { font-size: .94rem; }
+.card .impact { font: 500 .82rem/1.4 var(--f-mono); color: var(--muted); border-top: 1px dashed var(--line); padding-top: 8px; margin-top: 2px; }
+
+/* Risks */
+.risks { display: grid; gap: 10px; }
+.risk { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--muted); border-radius: 10px; padding: 14px 16px; display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 4px 16px; }
+.risk.alta { border-left-color: var(--risk); }
+.risk.media { border-left-color: var(--lantern-mark); }
+.risk .lvl { font: 500 .72rem/1.5 var(--f-mono); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.risk.alta .lvl { color: var(--risk); }
+.risk.media .lvl { color: var(--lantern); }
+.risk > div { display: grid; gap: 4px; min-width: 0; }
+.risk p { font-size: .94rem; }
+.risk h3 { font-size: 1rem; }
+
+.plain { display: grid; gap: 10px; max-width: 720px; font-size: .96rem; }
+.plain ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; }
+.sources { font-size: .86rem; color: var(--muted); display: grid; gap: 6px; max-width: 760px; }
+.sources ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+footer { font-size: .84rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; }
+
+@media (max-width: 860px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cols3 { grid-template-columns: minmax(0, 1fr); }
+  .split { grid-template-columns: minmax(0, 1fr); }
+  .cards { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .wrap { padding-block: 24px 56px; gap: 52px; }
+  .day { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .day.head { display: none; }
+  .day .who { display: block; }
+  .day.chg .mine { margin: 0; }
+  .risk { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 380px) {
+  .figures { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">6–24 ene 2027 · 16 noches · 3 viajeros</p>
+      <h1>Vietnam 2027, a examen</h1>
+      <p class="lede">La ruta de tus amigos comparada con lo que recomienda casi todo el mundo y con lo que haría yo si solo pudiera ir una vez en la vida. Vuelos y Hang En comprobados el 25 de noviembre de 2026.</p>
+      <p class="route">BCN → HAN → Ha Giang → Ninh Binh → Phong Nha → Hang En → Hai Van → Hoi An → PQC → SGN → BCN</p>
+    </div>
+    <aside class="verdict" aria-label="Veredicto">
+      <p class="eyebrow">Su ruta</p>
+      <p class="score">8<small>/10</small></p>
+      <p>Muy buena base. Acierta en lo difícil y falla en el ritmo: tres días mal montados y un crucero que en enero rinde poco.</p>
+      <p class="sub">Con cinco cambios sale un viaje más completo por unos 100–150 € menos por persona.</p>
+    </aside>
+  </header>
+
+  <div class="figures">
+    <div class="fig"><b>826 €</b><span>Vuelo Emirates por persona, ida y vuelta, 2 maletas facturadas</span></div>
+    <div class="fig"><b>≈ 2.690 €</b><span>Su ruta por persona, todo incluido (2.420–2.960 €)</span></div>
+    <div class="fig"><b>≈ 2.565 €</b><span>Mi ruta por persona, todo incluido (2.320–2.810 €)</span></div>
+    <div class="fig warn"><b>3 dic</b><span>Límite aproximado para Hang En: Oxalis pide los datos de forma física 45 días antes</span></div>
+  </div>
+
+  <section aria-labelledby="s-veredicto">
+    <div class="sec-head">
+      <p class="eyebrow">El veredicto</p>
+      <h2 id="s-veredicto">Lo que acierta, lo que falla y lo que cambiaría</h2>
+    </div>
+    <div class="cols3">
+      <div class="col">
+        <h3><span class="dot ok"></span>Acierta</h3>
+        <ul>
+          <li>Ha Giang en 4 días con easy riders. El domingo 10 cae justo en el mercado de Dong Van.</li>
+          <li>Hang En: la única forma asequible de dormir dentro de una cueva gigante.</li>
+          <li>Norte a sur con vuelo multidestino: frío al principio y playa al final, en la mejor época del sur.</li>
+          <li>Hai Van en moto y pesca en Phu Quoc en plena temporada.</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3><span class="dot bad"></span>Falla</h3>
+        <ul>
+          <li><b>12 ene:</b> no hay bus directo Ha Giang → Ninh Binh por la tarde.</li>
+          <li><b>18 ene:</b> salís de la cueva hacia las 18:00 y el plan mete 3–4 h de coche hasta Hue.</li>
+          <li>Hoi An, de lo más valorado del país, tiene una sola noche.</li>
+          <li>El crucero cuesta 120–180 € y unas 7 h de furgoneta para 24 h con niebla probable.</li>
+          <li>El 7 aterrizáis a las 18:00: el food tour de esa noche no entra.</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3><span class="dot chg"></span>Cambiaría</h3>
+        <ul>
+          <li>El crucero por Hanói con calma y un día de margen.</li>
+          <li>Dormir el 18 en Phong Nha y pasar por Hue sin noche.</li>
+          <li>Hoi An 2 noches y Phu Quoc 2, sin perder la pesca ni el snorkel.</li>
+          <li>Añadir Paradise Cave y una mañana en Saigón el día 23.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-imprescindibles">
+    <div class="sec-head">
+      <p class="eyebrow">Frente a lo imprescindible</p>
+      <h2 id="s-imprescindibles">¿Cuánto se parece a lo que recomienda todo el mundo?</h2>
+      <p>Los once sitios que repiten casi todas las guías y foros de viajeros para un primer viaje de norte a sur, y cómo los trata cada ruta.</p>
+    </div>
+    <div class="scroll">
+      <table class="minw">
+        <thead><tr><th>Sitio</th><th>Consenso</th><th>Su ruta</th><th>Mi ruta</th><th>Comentario</th></tr></thead>
+        <tbody>
+          <tr><td><b>Hanói</b></td><td>Muy alto</td><td><span class="pill medias">A medias</span></td><td><span class="pill si">Sí</span></td><td>Ellos llegan el 7 a las 20:00 y pasan unas horas el 15. Yo le doy la tarde del 14 y el día 15.</td></tr>
+          <tr><td><b>Bahía de Ha Long / Lan Ha</b></td><td>Muy alto</td><td><span class="pill si">Sí</span></td><td><span class="pill no">No</span></td><td>La foto más famosa del país, pero en enero hay niebla y el agua está fría. Ninh Binh da el mismo paisaje de karst sobre agua.</td></tr>
+          <tr><td><b>Ninh Binh</b></td><td>Muy alto</td><td><span class="pill si">Sí</span></td><td><span class="pill si">Sí</span></td><td>2 noches es lo justo.</td></tr>
+          <tr><td><b>Ha Giang (o Sapa)</b></td><td>Alto</td><td><span class="pill si">Sí</span></td><td><span class="pill si">Sí</span></td><td>Para un viaje de aventura, mejor que Sapa, que en enero tiene las terrazas marrones.</td></tr>
+          <tr><td><b>Phong Nha</b></td><td>Alto</td><td><span class="pill si">Sí</span></td><td><span class="pill si">Sí</span></td><td>Yo añado Paradise Cave, la cueva más espectacular de las de visita libre.</td></tr>
+          <tr><td><b>Hoi An</b></td><td>Muy alto</td><td><span class="pill medias">1 noche</span></td><td><span class="pill si">2 noches</span></td><td>Llegan de noche tras Hai Van y se van a la mañana siguiente.</td></tr>
+          <tr><td><b>Paso de Hai Van</b></td><td>Medio-alto</td><td><span class="pill si">Sí</span></td><td><span class="pill si">Sí</span></td><td>En moto, como debe ser.</td></tr>
+          <tr><td><b>Hue</b></td><td>Medio</td><td><span class="pill no">De paso</span></td><td><span class="pill no">De paso</span></td><td>En su ruta llegan a las 22:00 y salen por la mañana. Cuadra con un viaje "sin museos".</td></tr>
+          <tr><td><b>Saigón</b></td><td>Alto</td><td><span class="pill no">Solo aeropuerto</span></td><td><span class="pill medias">4–5 h</span></td><td>El Emirates sale a las 18:00: hay mañana libre si se vuela temprano desde Phu Quoc.</td></tr>
+          <tr><td><b>Delta del Mekong</b></td><td>Alto</td><td><span class="pill no">No</span></td><td><span class="pill no">No</span></td><td>No cabe sin sacrificar otra cosa grande.</td></tr>
+          <tr><td><b>Playa del sur</b></td><td>Medio</td><td><span class="pill si">3 noches</span></td><td><span class="pill si">2 noches</span></td><td>Phu Quoc está muy urbanizado, pero en enero es lo mejor para pescar y bucear.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="callout">Su ruta cubre bien <b>6 de 11</b> y deja 2 a medias. La mía cubre bien <b>7</b> y deja 1 a medias. Las dos dejan fuera el Mekong. Lo que cambia es la profundidad: menos sitios a medias. A cambio, su ruta tiene tres cosas que casi nadie hace: dormir en Hang En, el mercado de Dong Van en domingo y un día de jigging.</p>
+  </section>
+
+  <section aria-labelledby="s-noches">
+    <div class="sec-head">
+      <p class="eyebrow">Ritmo</p>
+      <h2 id="s-noches">Dónde se van las 16 noches</h2>
+    </div>
+    <div class="split">
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Parada</th><th class="r">Su ruta</th><th class="r">Mi ruta</th></tr></thead>
+          <tbody>
+            <tr><td>Hanói</td><td class="r">1</td><td class="r"><span class="delta-up">2</span></td></tr>
+            <tr><td>Ha Giang (loop)</td><td class="r">4</td><td class="r">4</td></tr>
+            <tr><td>Ninh Binh</td><td class="r">2</td><td class="r">2</td></tr>
+            <tr><td>Barco en Lan Ha</td><td class="r">1</td><td class="r"><span class="delta-down">0</span></td></tr>
+            <tr><td>Tren nocturno</td><td class="r">1</td><td class="r">1</td></tr>
+            <tr><td>Phong Nha</td><td class="r">1</td><td class="r"><span class="delta-up">2</span></td></tr>
+            <tr><td>Dentro de Hang En</td><td class="r">1</td><td class="r">1</td></tr>
+            <tr><td>Hue</td><td class="r">1</td><td class="r"><span class="delta-down">0</span></td></tr>
+            <tr><td>Hoi An</td><td class="r">1</td><td class="r"><span class="delta-up">2</span></td></tr>
+            <tr><td>Phu Quoc</td><td class="r">3</td><td class="r"><span class="delta-down">2</span></td></tr>
+            <tr class="total"><td>Total</td><td class="r">16</td><td class="r">16</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="metrics">
+        <div class="metric"><p class="vs num">≈ 27 h<i>→</i><em>≈ 22 h</em></p><span>Horas de furgoneta, bus o coche de día, sin contar el tren nocturno ni las motos.</span></div>
+        <div class="metric"><p class="vs num">2<i>→</i><em>0</em></p><span>Llegadas pasadas las 22:00 después de un día duro (12 y 18 de enero).</span></div>
+        <div class="metric"><p class="vs num">0<i>→</i><em>1</em></p><span>Días sin plan fijo para descansar o absorber un retraso. En su ruta no hay ninguno hasta Phu Quoc.</span></div>
+        <div class="metric"><p class="vs num">1<i>→</i><em>2</em></p><span>Noches en el mismo hotel de Phong Nha: podéis dejar allí las maletas mientras dormís en la cueva.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-dias">
+    <div class="sec-head">
+      <p class="eyebrow">Día a día</p>
+      <h2 id="s-dias">Su ruta y la mía, fecha a fecha</h2>
+      <p class="legend"><span><span class="swatch"></span>Día que cambio</span><span>Los días en gris son iguales en las dos rutas.</span></p>
+    </div>
+    <div class="days">
+      <div class="day head"><span>Fecha</span><span>Su ruta</span><span>Mi ruta</span></div>
+
+      <div class="day same"><div class="date"><b>Mié 6</b>Barcelona</div><div><span class="who">Su ruta</span>EK188, Barcelona 20:40 → Dubái.</div><div class="mine"><span class="who">Mi ruta</span>Igual.</div></div>
+
+      <div class="day chg"><div class="date"><b>Jue 7</b>Hanói</div><div><span class="who">Su ruta</span>EK388 llega a Hanói a las 18:00. Paseo por Hoan Kiem y food tour guiado.</div><div class="mine"><span class="who">Mi ruta</span>Hotel en el barrio antiguo hacia las 20:00. Cena de bún chả y cerveza, sin tour: no da tiempo.</div></div>
+
+      <div class="day same"><div class="date"><b>Vie 8</b>Ha Giang</div><div><span class="who">Su ruta</span>Limusina a Ha Giang, 6–7 h. Maletas grandes en el hotel de Hanói.</div><div class="mine"><span class="who">Mi ruta</span>Igual.</div></div>
+
+      <div class="day same"><div class="date"><b>Sáb 9</b>Dong Van</div><div><span class="who">Su ruta</span>Loop 1: Puerta del Cielo de Quan Ba, Yen Minh, meseta de Dong Van.</div><div class="mine"><span class="who">Mi ruta</span>Igual.</div></div>
+
+      <div class="day same"><div class="date"><b>Dom 10</b>Meo Vac</div><div><span class="who">Su ruta</span>Loop 2: mercado dominical de Dong Van, Ma Pi Leng, barca por el Nho Que.</div><div class="mine"><span class="who">Mi ruta</span>Igual.</div></div>
+
+      <div class="day same"><div class="date"><b>Lun 11</b>Du Gia</div><div><span class="who">Su ruta</span>Loop 3: pueblos de montaña y cascada de Du Gia.</div><div class="mine"><span class="who">Mi ruta</span>Igual.</div></div>
+
+      <div class="day chg"><div class="date"><b>Mar 12</b>Ninh Binh</div><div><span class="who">Su ruta</span>Fin del loop a mediodía y bus a Ninh Binh, directo o vía Hanói. Por la tarde no hay directo: llegada hacia medianoche.</div><div class="mine"><span class="who">Mi ruta</span>Fin del loop y coche privado a Tam Coc, unas 7 h. Llegada hacia las 20:30.</div></div>
+
+      <div class="day same"><div class="date"><b>Mié 13</b>Ninh Binh</div><div><span class="who">Su ruta</span>Barca por Trang An, bici entre arrozales, atardecer en Hang Mua.</div><div class="mine"><span class="who">Mi ruta</span>Igual, con Trang An a primera hora para evitar grupos.</div></div>
+
+      <div class="day chg"><div class="date"><b>Jue 14</b>Lan Ha / Hanói</div><div><span class="who">Su ruta</span>Recogida en Ninh Binh, 3–4 h hasta Lan Ha, kayak y noche a bordo.</div><div class="mine"><span class="who">Mi ruta</span>Mañana en Ninh Binh (Hang Mua al amanecer o Bich Dong). Bus a Hanói, 2 h. Tarde en el barrio antiguo y food tour por la noche.</div></div>
+
+      <div class="day chg"><div class="date"><b>Vie 15</b>Hanói → tren</div><div><span class="who">Su ruta</span>Desembarque, 2,5–3,5 h hasta Hanói y tren nocturno a Dong Hoi.</div><div class="mine"><span class="who">Mi ruta</span>Día de margen en Hanói: lago del Oeste en bici, puente Long Bien, mercado Dong Xuan, bia hoi. Tren SE1 a las 21:45.</div></div>
+
+      <div class="day chg"><div class="date"><b>Sáb 16</b>Phong Nha</div><div><span class="who">Su ruta</span>Llegada por la mañana. Dark Cave: tirolina, kayak y barro.</div><div class="mine"><span class="who">Mi ruta</span>Llegada a las 07:21. Paradise Cave por la mañana y Dark Cave o cueva de Phong Nha en barca por la tarde.</div></div>
+
+      <div class="day same"><div class="date"><b>Dom 17</b>Hang En</div><div><span class="who">Su ruta</span>Recogida 7:30–8:00. Jungla, Ban Doong y noche en tienda dentro de la cueva.</div><div class="mine"><span class="who">Mi ruta</span>Igual.</div></div>
+
+      <div class="day chg"><div class="date"><b>Lun 18</b>Phong Nha</div><div><span class="who">Su ruta</span>Vuelta con subida de 450 m, llegada a Phong Nha hacia las 18:00 y 3–4 h de coche a Hue. Cama hacia las 22:00.</div><div class="mine"><span class="who">Mi ruta</span>Vuelta de la cueva, ducha, cena y cama en el mismo hotel de Phong Nha.</div></div>
+
+      <div class="day chg"><div class="date"><b>Mar 19</b>Hoi An</div><div><span class="who">Su ruta</span>Hue → Hoi An con easy rider por Hai Van. Farolillos por la noche.</div><div class="mine"><span class="who">Mi ruta</span>Coche temprano a Hue (3,5 h), vistazo a la muralla de la Ciudadela y easy rider por Hai Van hasta Hoi An.</div></div>
+
+      <div class="day chg"><div class="date"><b>Mié 20</b>Hoi An / Phu Quoc</div><div><span class="who">Su ruta</span>Bici por Cam Thanh y vuelo de Da Nang a Phu Quoc.</div><div class="mine"><span class="who">Mi ruta</span>Día entero en Hoi An: bici y barcas de bambú en Cam Thanh, playa de An Bang, sastre y casco antiguo de noche.</div></div>
+
+      <div class="day chg"><div class="date"><b>Jue 21</b>Phu Quoc</div><div><span class="who">Su ruta</span>Excursión de snorkel por An Thoi y pesca de calamar al atardecer.</div><div class="mine"><span class="who">Mi ruta</span>Vuelo Da Nang 9:55 → Phu Quoc 11:40. Tarde en Bai Sao y pesca de calamar.</div></div>
+
+      <div class="day chg"><div class="date"><b>Vie 22</b>Phu Quoc</div><div><span class="who">Su ruta</span>Chárter de pesca: jigging y curricán.</div><div class="mine"><span class="who">Mi ruta</span>Chárter privado de día entero: jigging por la mañana y parada de snorkel en las islas de An Thoi.</div></div>
+
+      <div class="day chg"><div class="date"><b>Sáb 23</b>Saigón</div><div><span class="who">Su ruta</span>Vuelo a Saigón por la mañana, tarde tranquila, EK365 a las 18:00.</div><div class="mine"><span class="who">Mi ruta</span>Vuelo de las 7:40, llegada 8:45. Bánh mì, café y Museo de los Restos de la Guerra o mercado Ben Thanh. Aeropuerto a las 15:00.</div></div>
+
+      <div class="day same"><div class="date"><b>Dom 24</b>Barcelona</div><div><span class="who">Su ruta</span>EK255, Dubái 3:45 → Barcelona 8:15.</div><div class="mine"><span class="who">Mi ruta</span>Igual.</div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-cambios">
+    <div class="sec-head">
+      <p class="eyebrow">Los cambios</p>
+      <h2 id="s-cambios">Qué cambio, por qué y cuánto cuesta</h2>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <p class="tag">12 ene</p>
+        <h3>Ha Giang → Ninh Binh en coche privado</h3>
+        <p>Los buses directos que salen en 12go parten a las 5:30 y las 6:20. Acabando el loop a mediodía, la opción en bus va vía Hanói y os deja en Tam Coc hacia medianoche. Entre tres, un coche son unos 50 € por persona.</p>
+        <p class="impact">+35 € por persona frente al bus</p>
+      </article>
+      <article class="card">
+        <p class="tag">14–15 ene</p>
+        <h3>Fuera el crucero, dentro Hanói y un día de margen</h3>
+        <p>En enero Lan Ha suele estar con niebla y no apetece bañarse. Son unas 7 h de furgoneta para 24 h a bordo, con un paisaje que ya veis en Trang An. A cambio, Hanói de verdad, el food tour en un día en que llegáis a tiempo y un colchón por si el norte se retrasa.</p>
+        <p class="impact">−120 a −180 € por persona</p>
+      </article>
+      <article class="card">
+        <p class="tag">15 ene</p>
+        <h3>Tren SE1, no SE3</h3>
+        <p>El SE1 sale de Hanói a las 21:45 y llega a Dong Hoi a las 07:21. El SE3 llega a las 04:45. Pedid litera blanda de 4 o vagón turístico.</p>
+        <p class="impact">Mismo precio: 30–65 € por persona</p>
+      </article>
+      <article class="card">
+        <p class="tag">16 ene</p>
+        <h3>Paradise Cave además de Dark Cave</h3>
+        <p>Dark Cave es la de la tirolina y el barro, divertida pero muy montada para turistas. Paradise Cave es la cueva "de postal": un kilómetro de pasarela entre formaciones enormes. Caben las dos el mismo día.</p>
+        <p class="impact">+9 € por persona (270.000 VND)</p>
+      </article>
+      <article class="card">
+        <p class="tag">18 ene</p>
+        <h3>Dormir en Phong Nha después de Hang En</h3>
+        <p>Según Oxalis, la vuelta a Phong Nha es hacia las 18:00, tras la subida más dura del tour. Meter 3–4 h de coche esa noche es el peor momento del viaje. Mismo hotel que el 16, con las maletas esperando.</p>
+        <p class="impact">Sin coste extra: cambia la noche de Hue por Phong Nha</p>
+      </article>
+      <article class="card">
+        <p class="tag">19–22 ene</p>
+        <h3>Hoi An 2 noches, Phu Quoc 2 con todo</h3>
+        <p>Hoi An se disfruta de noche y sin prisa. En Phu Quoc no perdéis nada: el calamar va la primera tarde y el snorkel se hace desde el propio barco de pesca, que al ser privado para donde queráis.</p>
+        <p class="impact">Neutro: una noche de Phu Quoc pasa a Hoi An</p>
+      </article>
+      <article class="card">
+        <p class="tag">23 ene</p>
+        <h3>Vuelo de las 7:40 y mañana en Saigón</h3>
+        <p>Sun PhuQuoc Airways a las 7:40 por 41 € o Vietjet a las 8:25 por 43 €. Ojo con el más barato, de 30 €: sale a las 19:50, después que vuestro Emirates. Saliendo temprano, cualquier retraso se recoloca en otro de los ~20 vuelos del día.</p>
+        <p class="impact">≈ 10 € de taxi y entradas</p>
+      </article>
+      <article class="card">
+        <p class="tag">7 ene</p>
+        <h3>Nada de food tour la primera noche</h3>
+        <p>EK388 aterriza a las 18:00. Con inmigración y el traslado, llegáis al hotel hacia las 20:00 tras 21 horas de viaje. El tour guiado pasa al 14.</p>
+        <p class="impact">Sin coste: se cambia de día</p>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-actividades">
+    <div class="sec-head">
+      <p class="eyebrow">Actividades</p>
+      <h2 id="s-actividades">Qué mantener, cambiar o añadir</h2>
+      <p>Precios por persona en un grupo de 3.</p>
+    </div>
+    <div class="scroll">
+      <table class="minw">
+        <thead><tr><th>Actividad</th><th class="r">Por persona</th><th>Veredicto</th><th>Por qué</th></tr></thead>
+        <tbody>
+          <tr><td><b>Ha Giang Loop, 4 días con easy rider</b></td><td class="r">190–280 €</td><td><span class="pill mantener">Mantener</span></td><td>La experiencia mejor valorada del país entre viajeros de aventura. Elegid grupo pequeño y evitad los loops de fiesta con 30 motos. Propina aparte.</td></tr>
+          <tr><td><b>Mercado de Dong Van, dom 10</b></td><td class="r">0 €</td><td><span class="pill mantener">Mantener</span></td><td>Que caiga en domingo es un acierto del plan.</td></tr>
+          <tr><td><b>Barca por Trang An</b></td><td class="r">≈ 9 €</td><td><span class="pill mantener">Mantener</span></td><td>A primera hora, antes que los grupos de Hanói.</td></tr>
+          <tr><td><b>Mirador de Hang Mua</b></td><td class="r">≈ 4 €</td><td><span class="pill mantener">Mantener</span></td><td>Al amanecer hay mucha menos gente que al atardecer.</td></tr>
+          <tr><td><b>Crucero por Lan Ha</b></td><td class="r">120–180 €</td><td><span class="pill cambiar">Cambiar</span></td><td>Enero con niebla, agua fría y 7 h de traslados. La recogida en Ninh Binh no es estándar y con 3 personas puede haber suplemento de camarote.</td></tr>
+          <tr><td><b>Food tour en Hanói</b></td><td class="r">25–30 €</td><td><span class="pill cambiar">Mover</span></td><td>Del día 7 al 14.</td></tr>
+          <tr><td><b>Dark Cave</b></td><td class="r">≈ 15 €</td><td><span class="pill opcional">Opcional</span></td><td>Divertida, pero lo que más luce de Phong Nha es Paradise Cave.</td></tr>
+          <tr><td><b>Paradise Cave</b></td><td class="r">≈ 9 €</td><td><span class="pill anadir">Añadir</span></td><td>La cueva más impresionante de visita libre.</td></tr>
+          <tr><td><b>Hang En con Oxalis</b></td><td class="r">≈ 315 €</td><td><span class="pill mantener">Mantener</span></td><td>9.500.000 VND (358 USD). La alternativa para dormir en una cueva así es Son Doong, por unos 3.000 USD. Si no cumplís los requisitos: Hang Tien en un día, 2.000.000 VND (≈ 67 €).</td></tr>
+          <tr><td><b>Paso de Hai Van en moto</b></td><td class="r">45–65 €</td><td><span class="pill mantener">Mantener</span></td><td>Uno de los mejores días de carretera del país. Confirmad que llevan las maletas en coche.</td></tr>
+          <tr><td><b>Bici y barcas de bambú en Cam Thanh</b></td><td class="r">10–15 €</td><td><span class="pill mantener">Mantener</span></td><td>Con dos noches en Hoi An entra sin prisa.</td></tr>
+          <tr><td><b>Excursión de snorkel en grupo</b></td><td class="r">20–35 €</td><td><span class="pill cambiar">Fusionar</span></td><td>Hacedlo desde el barco de pesca privado.</td></tr>
+          <tr><td><b>Pesca de calamar nocturna</b></td><td class="r">12–25 €</td><td><span class="pill mantener">Mantener</span></td><td>Barata y divertida.</td></tr>
+          <tr><td><b>Chárter de pesca privado</b></td><td class="r">100–160 €</td><td><span class="pill mantener">Mantener</span></td><td>Los 130 USD del Word son el barco más básico. Un jigging serio ronda 300–450 USD por barco. Enero es temporada.</td></tr>
+          <tr><td><b>Mañana en Saigón</b></td><td class="r">5–10 €</td><td><span class="pill anadir">Añadir</span></td><td>Llegáis a las 8:45 y el vuelo sale a las 18:00.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-dinero">
+    <div class="sec-head">
+      <p class="eyebrow">Presupuesto</p>
+      <h2 id="s-dinero">Cuánto cuesta de verdad, por persona</h2>
+      <p>La columna del Word es su presupuesto para 2 dividido entre dos. Las otras dos son mi estimación para 3 personas en habitación triple, con 1 € ≈ 30.000 VND ≈ 1,15 USD.</p>
+    </div>
+    <div class="scroll">
+      <table class="minw">
+        <thead><tr><th>Partida</th><th class="r">Word ÷ 2</th><th class="r">Su ruta</th><th class="r">Mi ruta</th><th>Nota</th></tr></thead>
+        <tbody>
+          <tr><td>Vuelo internacional</td><td class="r">600–750</td><td class="r">826</td><td class="r">826</td><td>Emirates, Google Flights 25 nov.</td></tr>
+          <tr><td>Vuelos internos</td><td class="r">75–125</td><td class="r">140–170</td><td class="r">140–170</td><td>Da Nang → Phu Quoc 86–112 €, Phu Quoc → Saigón 41–59 €, más maleta. <span class="note">El Word se queda corto.</span></td></tr>
+          <tr><td>Buses, tren, coches y traslados</td><td class="r">75–125</td><td class="r">150–190</td><td class="r">150–190</td><td>Incluye el coche Ha Giang → Ninh Binh en las dos rutas.</td></tr>
+          <tr><td>Alojamiento</td><td class="r">175–250</td><td class="r">130–200</td><td class="r">145–220</td><td>10 y 11 noches de hotel. En triple sale más barato por cabeza.</td></tr>
+          <tr><td>Ha Giang Loop</td><td class="r">260–350</td><td class="r">190–280</td><td class="r">190–280</td><td>Tours de 4 días entre 170 y 350 USD. <span class="note">El Word se pasa un poco.</span></td></tr>
+          <tr><td>Crucero por Lan Ha</td><td class="r">110–150</td><td class="r">120–180</td><td class="r">0</td><td>Más recogida en Ninh Binh.</td></tr>
+          <tr><td>Hang En</td><td class="r">330</td><td class="r">315</td><td class="r">315</td><td>Precio oficial de Oxalis.</td></tr>
+          <tr><td>Resto de actividades, con Hai Van</td><td class="r">175–250</td><td class="r">240–345</td><td class="r">245–355</td><td>La pesca seria es lo que más sube.</td></tr>
+          <tr><td>Comida y bebida</td><td class="r">125–175</td><td class="r">190–270</td><td class="r">190–270</td><td>12–17 € al día. <span class="note">El Word se queda corto.</span></td></tr>
+          <tr><td>Seguro, eSIM e imprevistos</td><td class="r">100–135</td><td class="r">90–130</td><td class="r">90–130</td><td>Seguro que cubra moto de pasajero y trekking.</td></tr>
+          <tr><td>Propinas</td><td class="r">0</td><td class="r">30–50</td><td class="r">30–50</td><td>Easy riders, guías y tripulación. <span class="note">No estaba en el Word.</span></td></tr>
+          <tr class="total"><td>Total por persona</td><td class="r">2.025–2.640</td><td class="r">2.420–2.960</td><td class="r">2.320–2.810</td><td>Lo más probable: ≈ 2.690 € y ≈ 2.565 €.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="callout">Cuatro actividades (Hang En, Ha Giang, crucero y pesca) suman <b>725–920 € por persona</b>, casi la mitad de lo que se gasta allí. Por eso Vietnam parece caro en este plan: dormir y comer sale a unos 40 € al día.</p>
+    <div class="plain">
+      <h3>Versión ajustada de mi ruta: ≈ 1.900–2.300 €</h3>
+      <ul>
+        <li>Hang Tien en un día en vez de Hang En: −250 €.</li>
+        <li>Barco de pesca compartido en vez de privado: −75 a −120 €.</li>
+        <li>Bus vía Hanói el día 12 en vez de coche: −35 €, llegando de madrugada.</li>
+        <li>Hoteles más sencillos y sin food tour: unos −55 €.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-riesgos">
+    <div class="sec-head">
+      <p class="eyebrow">Riesgos y fechas límite</p>
+      <h2 id="s-riesgos">Lo que puede romper el viaje si no se mira ya</h2>
+    </div>
+    <div class="risks">
+      <div class="risk alta"><p class="lvl">Alta · ya</p><div><h3>Hang En: plazas, requisitos y plazo</h3><p>Fechas fijas y máximo 16 personas. Oxalis pide los datos de salud y forma física 45 días antes, hacia el 3 de diciembre para salir el 17. Requisitos: en los últimos 12 meses, un trekking con noche fuera o rutas de al menos 6 km al día y 500 m de desnivel; correr 5 km en menos de 45 minutos y subir 5 pisos seguidos. Son 25 km y 650 m de desnivel, más de lo que dice el Word. Reembolso completo hasta 7 días antes; después, nada.</p></div></div>
+      <div class="risk alta"><p class="lvl">Alta</p><div><h3>Ha Giang → Ninh Binh el 12</h3><p>Los directos que aparecen salen de madrugada. Reservad el coche privado o un traslado con la propia empresa del loop.</p></div></div>
+      <div class="risk media"><p class="lvl">Media</p><div><h3>Vuelos internos en billetes separados</h3><p>Si Emirates cambia horarios o un vuelo interno se retrasa, nadie os recoloca. El de Phu Quoc a Saigón, siempre por la mañana.</p></div></div>
+      <div class="risk media"><p class="lvl">Media</p><div><h3>Seguro de viaje</h3><p>Tiene que cubrir ir de pasajero en moto, el trekking de Hang En y las actividades en el mar. Muchos seguros básicos excluyen las motos.</p></div></div>
+      <div class="risk media"><p class="lvl">Media</p><div><h3>Equipaje</h3><p>Emirates incluye 2 maletas, pero en Ha Giang solo cabe una mochila en la moto. Dejad las maletas en el hotel de Hanói y recogedlas el 14 (o el 15 en su ruta).</p></div></div>
+      <div class="risk"><p class="lvl">Baja</p><div><h3>Clima y expectativas</h3><p>Ha Giang de 5 a 15 °C, con noches cerca de 0 en Dong Van. Ninh Binh nublado y con los arrozales sin verde. Centro con llovizna y 18–24 °C. Phu Quoc seco y a 30 °C. El Tet cae el 6 de febrero: volvéis antes, pero trenes y vuelos suben a finales de enero.</p></div></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-bahia">
+    <div class="sec-head">
+      <p class="eyebrow">Plan B</p>
+      <h2 id="s-bahia">Si queréis mantener la bahía</h2>
+    </div>
+    <div class="plain">
+      <p>Es una decisión defendible: Ha Long y Lan Ha son la imagen de Vietnam y la niebla también tiene su encanto. En ese caso haría el ajuste mínimo sobre su ruta:</p>
+      <ul>
+        <li>Coche privado de Ha Giang a Ninh Binh el 12.</li>
+        <li>Food tour la tarde del 15 en lugar del 7, y tren SE1.</li>
+        <li>Paradise Cave el 16.</li>
+        <li>Noche del 18 en Phong Nha y el 19 directo a Hoi An pasando por Hue y Hai Van.</li>
+        <li>El 20, mañana en Hoi An y vuelo de las 12:40 o 13:15 a Phu Quoc.</li>
+        <li>Vuelo de las 7:40 el 23 y mañana en Saigón.</li>
+      </ul>
+      <p>Se queda en unos 2.700 € por persona y arregla los dos días peores. Hoi An sigue con una noche.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="s-pierde">
+    <div class="sec-head">
+      <p class="eyebrow">Lo que queda fuera</p>
+      <h2 id="s-pierde">Lo que os perdéis igualmente</h2>
+    </div>
+    <div class="plain">
+      <ul>
+        <li><b>Delta del Mekong:</b> mercados flotantes y canales. Necesita al menos 2 días desde Saigón.</li>
+        <li><b>Túneles de Cu Chi:</b> medio día desde Saigón; no cabe con un vuelo a las 18:00.</li>
+        <li><b>Hue imperial:</b> Ciudadela y tumbas, 1 día completo.</li>
+        <li><b>Sapa y Da Lat:</b> Ha Giang sustituye a Sapa con ventaja; Da Lat sería por el barranquismo.</li>
+      </ul>
+      <p>Para meter cualquiera de ellos habría que quitar algo grande. Con 16 noches, prefiero hacer bien lo que hay.</p>
+    </div>
+  </section>
+
+  <section class="sources" aria-labelledby="s-fuentes">
+    <h3 id="s-fuentes">Fuentes</h3>
+    <ul>
+      <li>Google Flights, consulta del 25 de noviembre de 2026: Emirates BCN–HAN / SGN–BCN, Da Nang–Phu Quoc del 20 de enero y Phu Quoc–Saigón del 23 de enero.</li>
+      <li><a href="https://oxalisadventure.com/tour/hang-en-cave-adventure/">Oxalis: Hang En Cave Adventure</a> (precio, temporada, requisitos, horarios y cancelación).</li>
+      <li><a href="https://12go.asia/en/travel/ha-giang/ninh-binh/?z=78258">12go: Ha Giang a Ninh Binh</a> y <a href="https://www.vietnamtourism.com/en/transport/hanoi-dong-hoi">Vietnam Tourism: horarios Hanói–Dong Hoi</a>.</li>
+      <li><a href="https://vietnamspot.ru/en/blog/phong-nha-paradise-cave">Vietnamspot: Paradise Cave</a> y <a href="https://www.vietnamtourism.com/en/phong-nha-ke-bang-national-park-tickets-complete-2026-price-guide-and-cave-selection">Vietnam Tourism: entradas de Phong Nha 2026</a>.</li>
+      <li><a href="https://www.expedia.com/things-to-do/the-ha-giang-loop-tour-4d-3n-easy-rider.a49756057.activity-details">Expedia</a> y <a href="https://www.viator.com/tours/Ha-Giang/Ha-Giang-loop-motorbike-trip-special-with-Dragon-Guide/d50728-229539P1">Viator</a>: tours del loop de Ha Giang.</li>
+      <li><a href="https://localvietnam.com/tour/hoi-an-hue-easy-rider-tour/">Local Vietnam: easy rider Hue–Hoi An</a>.</li>
+      <li><a href="https://www.vietnamtourism.com/en/cruises/lan-ha">Vietnam Tourism: cruceros por Lan Ha</a>.</li>
+      <li><a href="https://vinwonders.com/en/wonderpedia/news/phu-quoc-fishing/">VinWonders: pesca en Phu Quoc</a> y <a href="https://fishingbooker.com/charters/view/54266">FishingBooker</a>.</li>
+      <li><a href="https://localvietnam.com/regions/central-vietnam/central-vietnam-january-weather/">Local Vietnam: el centro en enero</a> y <a href="https://www.roughguides.com/vietnam/when-to-go/january/">Rough Guides: Vietnam en enero</a>.</li>
+      <li><a href="https://publicholidays.com/lunar-new-year/">PublicHolidays: Año Nuevo Lunar 2027</a>.</li>
+    </ul>
+  </section>
+
+  <footer>Análisis del 25 de noviembre de 2026. Los vuelos y Hang En son precios comprobados ese día; el resto son estimaciones a partir de tarifas publicadas en 2026 y pueden moverse.</footer>
+</div>
+
+</body></html>
