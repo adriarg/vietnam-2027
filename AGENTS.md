@@ -6,6 +6,7 @@ Este archivo resume todo lo hablado con Claude hasta el 2026-12-03 (traspaso a A
 ## Archivos
 - `vietnam-2027-a-examen.html`: el informe completo del 2026-11-25 (abrir en el navegador). Ruta de los amigos frente a la ruta optimizada, día a día, actividades, presupuesto, riesgos y fuentes.
 - `GUIA.md`: guía práctica del 2026-12-05 (dinero, apps, estafas, clima, qué hacer y qué no en cada parada, comida, frases). Ampliarla aquí cuando se aprenda algo.
+- `CONSEJOS-JOEL.md`: consejos de Joel, amigo inglés que ya fue (2026-12-14), comentados.
 - El Word original con la ruta de los amigos lo tiene el usuario; si lo sube al repo, estará junto a estos archivos.
 
 ## Lo básico
@@ -75,3 +76,4 @@ Avisándoles del plazo de Hang En (3 dic), los requisitos físicos, el precio y 
 - Festival de farolillos de Hoi An el **21 ene 2027**: con la ruta actual os vais esa mañana. ¿Alargar Hoi An a 3 noches y dejar Phu Quoc en 1? Opciones en `GUIA.md`.
 - Phu Quoc está en obras por la cumbre APEC (nov. 2027): hotel lejos del aeropuerto y de las obras.
 - Tet 2027 cae el 6 feb; trenes en temporada alta desde el 23 ene. El SE1 del 15 no se ve afectado, pero reservar ya.
+- Joel insiste en Hoi An ≥ 3 noches y Saigón 2–3 días; también en Hoa Lu (Ninh Binh) y The Duck Stop (Phong Nha). Recomendación: Hoi An 19–21 + festival, Phu Quoc 1 noche; Saigón se queda en media mañana salvo que quiten otra cosa.
