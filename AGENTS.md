@@ -4,6 +4,7 @@ Habla siempre en español de España y tutea. Respuestas cortas y claras; si alg
 Este archivo resume todo lo hablado con Claude hasta el 2026-12-03 (traspaso a Antigravity). Si se decide o se aprende algo nuevo del viaje, apúntalo aquí mismo y súbelo a GitHub en ese momento (commit y push a `main` del repo privado `adriarg/vietnam-2027`): cada conversación nueva arranca leyendo este archivo, y lo que no se sube se pierde.
 
 ## Archivos
+- **`RUTA.md`: la ruta vigente (2026-12-14), basada en los consejos de Joel.**
 - `vietnam-2027-a-examen.html`: el informe completo del 2026-11-25 (abrir en el navegador). Ruta de los amigos frente a la ruta optimizada, día a día, actividades, presupuesto, riesgos y fuentes.
 - `GUIA.md`: guía práctica del 2026-12-05 (dinero, apps, estafas, clima, qué hacer y qué no en cada parada, comida, frases). Ampliarla aquí cuando se aprenda algo.
 - `CONSEJOS-JOEL.md`: consejos de Joel, amigo inglés que ya fue (2026-12-14), comentados.
@@ -22,7 +23,9 @@ Este archivo resume todo lo hablado con Claude hasta el 2026-12-03 (traspaso a A
 - Descartado: FLYBETTER (solo 2.500 millas), cashback (no hay en España), descuento corporativo EY de un amigo (probablemente no transferible).
 - Estado: pendiente de que el usuario confirme si ya está comprado.
 
-## Ruta recomendada (cambios sobre la de los amigos)
+## Ruta antigua (OBSOLETA desde 2026-12-14, ver `RUTA.md`)
+El usuario prefiere seguir los consejos de Joel. Lo de abajo solo es de consulta.
+
 1. Día 7: nada de food tour la primera noche (llegada al hotel ~20:00). El food tour pasa al día 14.
 2. Día 12: coche privado de Ha Giang a Tam Coc (~50 € por persona, llegada ~20:30), no bus (llegaría ~medianoche).
 3. Días 14–15: sin crucero por Lan Ha (niebla y frío en enero, ~7 h de furgoneta). A cambio, Hanói con calma y un día de margen. Plan B si quieren la bahía: está en el informe.
@@ -77,3 +80,8 @@ Avisándoles del plazo de Hang En (3 dic), los requisitos físicos, el precio y 
 - Phu Quoc está en obras por la cumbre APEC (nov. 2027): hotel lejos del aeropuerto y de las obras.
 - Tet 2027 cae el 6 feb; trenes en temporada alta desde el 23 ene. El SE1 del 15 no se ve afectado, pero reservar ya.
 - Joel insiste en Hoi An ≥ 3 noches y Saigón 2–3 días; también en Hoa Lu (Ninh Binh) y The Duck Stop (Phong Nha). Recomendación: Hoi An 19–21 + festival, Phu Quoc 1 noche; Saigón se queda en media mañana salvo que quiten otra cosa.
+
+## Cambio de enfoque (2026-12-14)
+- El usuario quiere seguir a Joel (amigo que ya fue) más que el informe antiguo, que considera "meh". Ruta en `RUTA.md`.
+- Fuera: Hang En, Phu Quoc, tren nocturno, crucero. Dentro: buses, Hoi An 4 noches, Hoa Lu, The Duck Stop, Hai Van conduciendo si tienen carné A.
+- Pendiente: ¿Mui Ne (opción B) o festival de farolillos + más Saigón? ¿Hang En ya estaba pagado?
