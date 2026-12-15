@@ -7,15 +7,15 @@ Fijo: llegada a Hanói el 7 ene a las ~18:00; vuelo de vuelta desde Saigón el 2
 | Noche | Dónde | Qué |
 |---|---|---|
 | 7 | Hanói | Llegada ~20:00, bún chả y a dormir |
-| 8 | Bus nocturno | Día en Hanói de compras y paseo. VIP cabin a Ha Giang a las 19:30 (llega de madrugada) |
-| 9 | Loop | Día 1: Quan Ba, Yen Minh |
-| 10 | Loop | Día 2 (domingo): mercado de Dong Van, Ma Pi Leng, barca por el Nho Que |
-| 11 | Loop | Día 3: Meo Vac, Du Gia |
-| 12 | Ninh Binh | Día 4: fin del loop y bus a Ninh Binh (o vía Hanói) |
-| 13 | Ninh Binh | Tam Coc en bici, Hang Mua al atardecer |
-| 14 | Ninh Binh | Trang An temprano y Hoa Lu |
-| 15 | Phong Nha | Bus a Phong Nha (~8 h; hay nocturno) |
-| 16 | Phong Nha | Paradise Cave y Bong Lai en moto con parada en The Duck Stop |
+| 8 | Hanói | Compras, barrio antiguo, Hoan Kiem, food tour |
+| 9 | Bus nocturno | Hanói: lago del Oeste, Long Bien, bia hoi. VIP cabin a Ha Giang a las 19:30. Maletas grandes con vosotros, se quedan en el hostal de Ha Giang |
+| 10 | Loop | Día 1: Quan Ba, Yen Minh |
+| 11 | Loop | Día 2: Dong Van, Ma Pi Leng, barca por el Nho Que (el mercado de Dong Van es en domingo, el 10: os lo perdéis) |
+| 12 | Loop | Día 3: Meo Vac, Du Gia |
+| 13 | Ninh Binh | Día 4: fin del loop y bus directo a Ninh Binh |
+| 14 | Ninh Binh | Tam Coc en bici, Hang Mua al atardecer |
+| 15 | Bus nocturno | Trang An temprano y Hoa Lu; por la noche bus a Phong Nha |
+| 16 | Phong Nha | Paradise Cave y Bong Lai con parada en The Duck Stop |
 | 17 | Hue | Bus (~4 h), Hue por la tarde |
 | 18 | Hoi An | Paso de Hai Van en moto (alquilar en Hue y devolver en Hoi An) |
 | 19 | Hoi An | Clase de cocina con barca de bambú, sastre |
