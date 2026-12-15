@@ -35,6 +35,7 @@ Bong o Mama's, porque las recomienda Joel, por 4 días (3 se quedan cortos). Esc
 - Contacto: WhatsApp +84 915 121 987 · Mamashomestayhg@gmail.com · Instagram @hagiangloop
 
 ## Email de confirmación (2026-12-15)
+- Ojo: llegó también un email del pedido **AT61451** con "Transaction failed" (intento de pago fallido, número anterior). El válido es **AT61452**. Pendiente: confirmarlo con Mama's por WhatsApp y revisar que el banco solo haya cobrado una vez.
 - Confirmado: inicio el 10 ene, noche gratis en dorm el 9, 4D3N easy rider, habitación familiar. Señal 6.000.000 + 300.000 de comisión. Resto: **12.720.000 VND** al llegar (efectivo; tarjeta +5 %). Pagarlo al hacer check-in, no a última hora.
 - **Los buses no están confirmados**: dicen que lo confirmarán por email o WhatsApp según disponibilidad.
 - Horario del día 1: check-in y pago 7:30–9:00, desayuno 8:00–8:30, prueba de moto 8:00–8:45, briefing 9:00, **salida 9:30**.
