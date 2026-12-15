@@ -10,7 +10,7 @@ Notas tal cual las pasó, con un comentario de Claude en cada una (→).
 5. Ninh Binh (Tam Coc)
 
 ## Vietnam
-- **"bong mamas"** → probablemente empresas del Ha Giang Loop: **Mama's Homestay** sale en las listas de operadores; "Bong" sin confirmar. Preguntar a Joel cuál usó.
+- **"bong mamas"** → casi seguro que son **Bong Hostel** (Bong Backpackers & Bikes) y **Mama's Homestay**, dos de las empresas más conocidas del Ha Giang Loop. Comparativa en `HA-GIANG.md`.
 - **Ninh Binh**: muy bueno. Ir *después* de Hanói, no antes (ya es así). Ir a **Tam Coc** y a **Hoa Lu** (antigua capital, templos de Dinh y Le). "No lo mires en internet": dejarse sorprender.
   → Hoa Lu no estaba en el plan: cabe la mañana del 14 en vez de Bich Dong.
 - **12Go Asia**: la app para todo el transporte. → Ya está en `GUIA.md`.

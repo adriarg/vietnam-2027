@@ -7,6 +7,7 @@ Este archivo resume todo lo hablado con Claude hasta el 2026-12-03 (traspaso a A
 - **`RUTA.md`: la ruta vigente (2026-12-14), basada en los consejos de Joel.**
 - `vietnam-2027-a-examen.html`: el informe completo del 2026-11-25 (abrir en el navegador). Ruta de los amigos frente a la ruta optimizada, día a día, actividades, presupuesto, riesgos y fuentes.
 - `GUIA.md`: guía práctica del 2026-12-05 (dinero, apps, estafas, clima, qué hacer y qué no en cada parada, comida, frases). Ampliarla aquí cuando se aprenda algo.
+- `HA-GIANG.md`: comparativa de empresas del loop y preguntas para reservar (2026-12-15).
 - `CONSEJOS-JOEL.md`: consejos de Joel, amigo inglés que ya fue (2026-12-14), comentados.
 - El Word original con la ruta de los amigos lo tiene el usuario; si lo sube al repo, estará junto a estos archivos.
 
