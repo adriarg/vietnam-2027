@@ -12,7 +12,7 @@ Fijo: llegada a Hanói el 7 ene a las ~18:00; vuelo de vuelta desde Saigón el 2
 | 10 | Loop | Día 1: Quan Ba, Yen Minh |
 | 11 | Loop | Día 2: Dong Van, Ma Pi Leng, barca por el Nho Que (el mercado de Dong Van es en domingo, el 10: os lo perdéis) |
 | 12 | Loop | Día 3: Meo Vac, Du Gia |
-| 13 | Ninh Binh | Día 4: fin del loop y bus directo a Ninh Binh |
+| 13 | Ninh Binh (desde madrugada) | Día 4: fin del loop. VIP cabin de Mama's a las 18:30, llegada a Ninh Binh hacia la 1–3 h. Reservar el hotel desde la noche del 13 para poder entrar al llegar |
 | 14 | Ninh Binh | Tam Coc en bici, Hang Mua al atardecer |
 | 15 | Bus nocturno | Trang An temprano y Hoa Lu; por la noche bus a Phong Nha |
 | 16 | Phong Nha | Paradise Cave y Bong Lai con parada en The Duck Stop |

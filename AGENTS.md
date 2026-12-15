@@ -86,4 +86,4 @@ Avisándoles del plazo de Hang En (3 dic), los requisitos físicos, el precio y 
 - El usuario quiere seguir a Joel (amigo que ya fue) más que el informe antiguo, que considera "meh". Ruta en `RUTA.md`.
 - Fuera: Hang En, Phu Quoc, tren nocturno, crucero. Dentro: buses, Hoi An 4 noches, Hoa Lu, The Duck Stop, Hai Van conduciendo si tienen carné A.
 - Pendiente: ¿Mui Ne (opción B) o festival de farolillos + más Saigón? ¿Hang En ya estaba pagado?
-- 2026-12-15: Hanói 7–9 antes del loop, bus nocturno el 9, loop 4D3N 10–13, vuelta directa a Ninh Binh el 13. Formulario del bus: ida 2027-01-09 VIP cabin 19:30, vuelta 2027-01-13 a Ninh Binh.
+- 2026-12-15: Hanói 7–9 antes del loop, bus nocturno el 9, loop 4D3N 10–13, vuelta directa a Ninh Binh el 13. Formulario del bus: ida 2027-01-09 VIP cabin 19:30, vuelta 2027-01-13 a Ninh Binh. Empresa elegida: Mama's Homestay (la de Joel). Vuelta: VIP cabin 18:30 desde Mama's, 450.000 VND.
