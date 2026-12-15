@@ -33,3 +33,7 @@ Opción B, con Mui Ne (buggies por las dunas): Hoi An 18–20 y el 21 vuelo a Sa
 
 ## Hai Van conduciendo vosotros
 Joel lo recomienda. Para hacerlo legal: carné A (o A2) + permiso internacional de conducir (lo da la DGT). Con el carné B solo vale hasta 50 cc. Sin eso, el seguro de viaje no cubre un accidente. Si nadie lo tiene, easy rider (~45–65 €).
+
+## Mapa
+- Ruta en Google Maps: https://www.google.com/maps/dir/Hanoi/Ha+Giang/Dong+Van/Meo+Vac/Tam+Coc,+Ninh+Binh/Phong+Nha/Hue/Hoi+An/Ho+Chi+Minh+City
+- Todos los sitios: importar `mapa.csv` en Google My Maps (mymaps.google.com → Crear mapa → Importar; columna de ubicación: Dirección; título: Nombre).
