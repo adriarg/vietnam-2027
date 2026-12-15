@@ -7,12 +7,12 @@ Fijo: llegada a Hanói el 7 ene a las ~18:00; vuelo de vuelta desde Saigón el 2
 | Noche | Dónde | Qué |
 |---|---|---|
 | 7 | Hanói | Llegada ~20:00, bún chả y a dormir |
-| 8 | Ha Giang | Recogida en Hanói (bus o limusina), empieza el loop |
-| 9 | Loop | Quan Ba, Yen Minh, Dong Van |
-| 10 | Loop | Domingo: mercado de Dong Van, Ma Pi Leng, barca por el Nho Que |
-| 11 | Bus nocturno o Ha Giang | Du Gia y vuelta a Hanói (te dejan allí) |
-| 12 | Hanói | Día en Hanói: barrio antiguo, lago del Oeste, food tour |
-| 13 | Ninh Binh | Bus (2 h). Tam Coc en bici, Hang Mua al atardecer |
+| 8 | Bus nocturno | Día en Hanói de compras y paseo. VIP cabin a Ha Giang a las 19:30 (llega de madrugada) |
+| 9 | Loop | Día 1: Quan Ba, Yen Minh |
+| 10 | Loop | Día 2 (domingo): mercado de Dong Van, Ma Pi Leng, barca por el Nho Que |
+| 11 | Loop | Día 3: Meo Vac, Du Gia |
+| 12 | Ninh Binh | Día 4: fin del loop y bus a Ninh Binh (o vía Hanói) |
+| 13 | Ninh Binh | Tam Coc en bici, Hang Mua al atardecer |
 | 14 | Ninh Binh | Trang An temprano y Hoa Lu |
 | 15 | Phong Nha | Bus a Phong Nha (~8 h; hay nocturno) |
 | 16 | Phong Nha | Paradise Cave y Bong Lai en moto con parada en The Duck Stop |
