@@ -29,6 +29,6 @@ Bong o Mama's, porque las recomienda Joel, por 4 días (3 se quedan cortos). Esc
 - Tour 4D3N con easy rider: 4.990.000 VND pp. **Fecha de inicio del tour: 2027-01-10** (el bus sale de Hanói el 9). Día 4 = 13, vuelta a Mama's a las 16:15.
 - Habitación familiar en los homestays: 550.000 VND/noche × 3 = 1.650.000 VND para los tres.
 - Bus ida Hanói 9 ene VIP cabin 19:30 (162 Tran Quang Khai): 350.000 pp. Vuelta a Ninh Binh 13 ene VIP cabin 18:30: 450.000 pp.
-- Total calculado: ~19.020.000 VND (~635 €) + permiso 250.000–260.000 pp en efectivo allí → ~660 € los tres, ~220 € pp. La web mostraba "NaN": pedir el total por escrito.
+- Total: 19.020.000 VND − 300.000 con el código **RSP** = **18.720.000 VND** (~625 €). Señal online 6.300.000 (2.000.000 pp + 100.000 pp de comisión). Resto en efectivo al llegar: ~12.720.000 VND + permiso ~255.000 pp.
 - Condiciones: **señal NO reembolsable** pase lo que pase. Cambio de fechas gratis avisando 24 h antes. Tarjeta o transferencia +5 %: pagar el resto en efectivo. Consigna de maletas en Mama's (pasaporte y dinero a recepción). Noche gratis en dorm la víspera (desde 14:00, recepción 24 h). Exigen seguro de viaje propio.
 - Contacto: WhatsApp +84 915 121 987 · Mamashomestayhg@gmail.com · Instagram @hagiangloop
