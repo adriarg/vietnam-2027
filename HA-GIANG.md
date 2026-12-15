@@ -33,3 +33,10 @@ Bong o Mama's, porque las recomienda Joel, por 4 días (3 se quedan cortos). Esc
 - Total: 19.020.000 VND − 300.000 con el código **RSP** = **18.720.000 VND** (~625 €). Señal online 6.300.000 (2.000.000 pp + 100.000 pp de comisión). Resto en efectivo al llegar: ~12.720.000 VND + permiso ~255.000 pp.
 - Condiciones: **señal NO reembolsable** pase lo que pase. Cambio de fechas gratis avisando 24 h antes. Tarjeta o transferencia +5 %: pagar el resto en efectivo. Consigna de maletas en Mama's (pasaporte y dinero a recepción). Noche gratis en dorm la víspera (desde 14:00, recepción 24 h). Exigen seguro de viaje propio.
 - Contacto: WhatsApp +84 915 121 987 · Mamashomestayhg@gmail.com · Instagram @hagiangloop
+
+## Email de confirmación (2026-12-15)
+- Confirmado: inicio el 10 ene, noche gratis en dorm el 9, 4D3N easy rider, habitación familiar. Señal 6.000.000 + 300.000 de comisión. Resto: **12.720.000 VND** al llegar (efectivo; tarjeta +5 %). Pagarlo al hacer check-in, no a última hora.
+- **Los buses no están confirmados**: dicen que lo confirmarán por email o WhatsApp según disponibilidad.
+- Horario del día 1: check-in y pago 7:30–9:00, desayuno 8:00–8:30, prueba de moto 8:00–8:45, briefing 9:00, **salida 9:30**.
+- Llevar **candado** para la taquilla. Enseñar el email en recepción. Seguirles en Instagram/TikTok = camiseta gratis.
+- Oficina: https://maps.app.goo.gl/WLVDHwXYv7UFmtLz5 · vídeo del primer día: https://youtu.be/kuR9IKeo3CQ
