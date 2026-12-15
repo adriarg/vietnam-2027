@@ -57,8 +57,8 @@ Urgente:
 - [ ] Cita de medicina del viajero (Drassanes o Sanidad Exterior). Lo probable: hepatitis A, fiebre tifoidea y tétanos al día; a valorar hepatitis B, rabia y encefalitis japonesa. Repelente con DEET.
 
 Antes de mediados de diciembre:
-- [ ] Ha Giang Loop, 8–12 ene: 4 días con easy rider, grupo pequeño.
-- [ ] Coche privado de Ha Giang a Ninh Binh el 12.
+- [x] Ha Giang Loop con Mama's, 10–13 ene (pedido AT61452, señal pagada 2026-12-15). Bus Hanói 9 ene 19:30, vuelta a Ninh Binh 13 ene 18:30.
+- [x] Ha Giang → Ninh Binh: incluido (VIP cabin de Mama's el 13).
 - [ ] Vuelos internos: Da Nang → Phu Quoc y Phu Quoc → Saigón (23 ene por la mañana).
 - [ ] Seguro de viaje que cubra ir de pasajero en moto, trekking y actividades en el mar.
 - [ ] Chárter de pesca en Phu Quoc.

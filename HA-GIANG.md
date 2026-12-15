@@ -25,7 +25,8 @@ Bong o Mama's, porque las recomienda Joel, por 4 días (3 se quedan cortos). Esc
 6. ¿Qué señal pedís y qué pasa si cancelamos?
 7. ¿Los conductores no beben durante el día?
 
-## Reserva con Mama's Homestay (2026-12-15, en curso)
+## Reserva con Mama's Homestay: PAGADA (pedido AT61452, 2026-12-15)
+- Señal pagada: 6.300.000 VND con tarjeta. Resto en efectivo al llegar: ~12.720.000 VND + permiso. La nota del pedido se cortó: lo de las maletas, Ninh Binh y el grupo se envía por WhatsApp.
 - Tour 4D3N con easy rider: 4.990.000 VND pp. **Fecha de inicio del tour: 2027-01-10** (el bus sale de Hanói el 9). Día 4 = 13, vuelta a Mama's a las 16:15.
 - Habitación familiar en los homestays: 550.000 VND/noche × 3 = 1.650.000 VND para los tres.
 - Bus ida Hanói 9 ene VIP cabin 19:30 (162 Tran Quang Khai): 350.000 pp. Vuelta a Ninh Binh 13 ene VIP cabin 18:30: 450.000 pp.
