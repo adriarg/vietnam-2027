@@ -22,7 +22,7 @@ Este archivo resume todo lo hablado con Claude hasta el 2026-12-03 (traspaso a A
 - Recomendación del 2026-11-29: comprar ya. No hay ofertas de Emirates a la vista (el Black Friday no tuvo descuentos en España; el de Boxing Day llega tarde) y a menos de 45 días de la salida el precio suele subir.
 - Duda abierta: confirmar si STUDENT vale para los 3 pasajeros o solo para el titular de la cuenta.
 - Descartado: FLYBETTER (solo 2.500 millas), cashback (no hay en España), descuento corporativo EY de un amigo (probablemente no transferible).
-- Estado: pendiente de que el usuario confirme si ya está comprado.
+- Estado: COMPRADO (confirmado 2026-12-28), no pagado con Revolut.
 
 ## Ruta antigua (OBSOLETA desde 2026-12-14, ver `RUTA.md`)
 El usuario prefiere seguir los consejos de Joel. Lo de abajo solo es de consulta.
@@ -52,7 +52,7 @@ El usuario prefiere seguir los consejos de Joel. Lo de abajo solo es de consulta
 ## Lista de tareas antes del 6 de enero
 Urgente:
 - [ ] Hang En: reservar y enviar los datos de salud y forma física (plazo ~3 dic).
-- [ ] Comprar el vuelo de Emirates.
+- [x] Comprar el vuelo de Emirates.
 - [ ] Revisar la vigencia de los 3 pasaportes.
 - [ ] Cita de medicina del viajero (Drassanes o Sanidad Exterior). Lo probable: hepatitis A, fiebre tifoidea y tétanos al día; a valorar hepatitis B, rabia y encefalitis japonesa. Repelente con DEET.
 
@@ -92,3 +92,4 @@ Avisándoles del plazo de Hang En (3 dic), los requisitos físicos, el precio y 
 - Al llegar a la 3ª autocompactación, un hook (`.claude/settings.json` + `.claude/hooks/compact-handoff.sh`) avisa a Claude para: escribir `TRASPASO-<fecha>.md`, commit+push, crear sesión nueva y **archivar** la actual.
 - **Nunca eliminar sesiones. Siempre archivar.**
 - 2026-12-28: Ha Long / Lan Ha descartado definitivamente (masificado, niebla en enero, mucho trayecto; Ninh Binh ya cubre ese paisaje). No volver a proponerlo.
+- 2026-12-28 Seguro: Revolut Metal descartado (solo cubre si el vuelo y el alojamiento se pagan con Revolut). Revisando el seguro Cigna de la empresa de Adrià (asistencia en viaje: límite, repatriación, pasajero en moto, certificado en inglés para Mama's).

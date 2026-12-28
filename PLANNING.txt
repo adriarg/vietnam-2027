@@ -9,7 +9,7 @@ VUELOS INTERNACIONALES (Emirates)
  IDA     EK188 Barcelona 6 ene 20:40 -> Dubái -> EK388 Hanói 7 ene ~18:00
  VUELTA  EK365 Saigón 23 ene 18:00 -> Dubái -> EK255 Barcelona 24 ene 8:15
  Precio  ~810-826 € por persona, 2 maletas (código STUDENT en emirates.com)
- Estado  ¿COMPRADO? Sin confirmar.
+ Estado  COMPRADO
 
 
 DÍA A DÍA
@@ -115,7 +115,7 @@ HA GIANG LOOP · MAMA'S HOMESTAY (PAGADO)
 
 PENDIENTE
 ---------
- [ ] Confirmar que el vuelo de Emirates está comprado
+ [x] Vuelo de Emirates comprado
  [ ] WhatsApp a Mama's: confirmar AT61452 y que AT61451 no vale, buses, la nota que se cortó
  [ ] Revisar que el banco solo haya cobrado la señal una vez
  [ ] Seguro de viaje que cubra ir de pasajero en moto (Mama's lo exige)
