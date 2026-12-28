@@ -65,7 +65,7 @@ Investigación del 2026-12-05. Complementa el informe `vietnam-2027-a-examen.htm
 | Hoi An | 20–25 °C, puede lloviznar | Ligera + chubasquero |
 | Phu Quoc / Saigón | 30–33 °C, seco, temporada alta | Playa, crema, gorra |
 
-Truco de maleta: Ha Giang lleva **solo mochila pequeña** (la maleta grande se queda en el hotel de Hanói). Llevad la ropa de playa ya separada en esa maleta.
+Truco de maleta: Ha Giang lleva **solo mochila pequeña** (la maleta grande se queda en la consigna de Mama's, en Ha Giang). Llevad la ropa de playa ya separada en esa maleta.
 
 ## Por zonas: qué hacer, trucos y qué no vale la pena
 
