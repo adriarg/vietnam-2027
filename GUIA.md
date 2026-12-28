@@ -76,7 +76,7 @@ Truco de maleta: Ha Giang lleva **solo mochila pequeña** (la maleta grande se q
 - Truco: Tạ Hiện ("calle de la cerveza") es de turistas; para ambiente local, bia hoi en cualquier esquina con taburetes de plástico.
 
 ### Ha Giang Loop (8–12 de enero)
-- **Easy rider, no conducir vosotros**: sin carné A + permiso internacional el seguro no cubre nada, y en enero hay niebla y frío.
+- **Easy rider, no conducir vosotros**: el permiso internacional español no vale en Vietnam, así que el seguro puede no cubrir nada, y en enero hay niebla y frío.
 - Elegir empresa con **grupo pequeño**, conductores **sin alcohol** durante el día y reseñas recientes en Google/TripAdvisor. Preguntar si dan ropa de abrigo, guantes y cojín para el asiento.
 - El **domingo 10** toca el mercado de Dong Van: ir temprano.
 - Imprescindibles: Ma Pi Leng y barca por el río Nho Que, Puerta del Cielo de Quan Ba, Lung Cu (bandera, norte del país), Du Gia.

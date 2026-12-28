@@ -63,7 +63,7 @@ DOM 17 ENE  PHONG NHA -> HUE
             Dormir: Hue
 
 LUN 18 ENE  HUE -> HOI AN por el paso de Hai Van en moto
-            (alquilar en Hue y devolver en Hoi An; ver nota del carné abajo)
+            (de pasajeros, con easy rider desde Hue, ~45-65 €)
             Dormir: Hoi An
 
 MAR 19 ENE  HOI AN
@@ -129,8 +129,8 @@ PENDIENTE
  [ ] Medicina del viajero (hepatitis A, tifoidea, tétanos; repelente con DEET)
  [ ] eSIM, tarjeta sin comisión, algo de dongs en efectivo (para pagar Mama's)
  [ ] Ropa de abrigo para Ha Giang (noches ~0 °C), mochila pequeña para el loop
- [ ] Hai Van en moto: carné A o A2 + permiso internacional (DGT).
-     Sin eso, el seguro no cubre: coged un easy rider (~45-65 €)
+ [ ] Hai Van: reservar easy rider. No conducir vosotros: el permiso
+     internacional español no vale en Vietnam, ni con carné A
 
 Todo lo demás (buses, hoteles, cuevas, clase de cocina) se reserva
 1-2 días antes por 12Go.

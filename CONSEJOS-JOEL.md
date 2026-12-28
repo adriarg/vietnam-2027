@@ -18,7 +18,7 @@ Notas tal cual las pasó, con un comentario de Claude en cada una (→).
   → Vale para hoteles sencillos y excursiones sueltas, **no** para: Emirates, Hang En (Oxalis), Ha Giang (lo dice él mismo), tren SE1 (temporada Tet cerca) ni vuelos internos.
 - **Ha Giang Loop: reservar ya.** Te recogen en Hanói y te dejan allí. → Coincide. Ojo: nosotros acabamos el 12 en Ninh Binh, no en Hanói: preguntar a la empresa si dejan en Ninh Binh o organizan el coche.
 - **Paso de Hai Van: 100 %.** Quizá llevar la moto vosotros, sin conductor, "no es difícil".
-  → Legalmente hace falta carné A + permiso internacional (el de España vale); sin eso el seguro no cubre un accidente. Si alguien tiene carné A, es viable alquilar en Hue y devolver en Hoi An. Si no, easy rider.
+  → Corregido el 2026-12-28: el permiso internacional español no vale en Vietnam, ni con carné A. Hacerlo con easy rider.
 - **Hoi An: mínimo 3 noches.** La mejor comida, ropa/trajes a medida, vida nocturna.
   → Refuerza la opción de alargar Hoi An a 3 noches (19–21) y ver el festival de farolillos del 21.
 - **Nu Eatery** (Hoi An): el bao de cerdo.

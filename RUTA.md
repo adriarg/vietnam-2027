@@ -17,7 +17,7 @@ Fijo: llegada a Hanói el 7 ene a las ~18:00; vuelo de vuelta desde Saigón el 2
 | 15 | Bus nocturno | Trang An temprano y Hoa Lu; por la noche bus a Phong Nha |
 | 16 | Phong Nha | Paradise Cave y Bong Lai con parada en The Duck Stop |
 | 17 | Hue | Bus (~4 h), Hue por la tarde |
-| 18 | Hoi An | Paso de Hai Van en moto (alquilar en Hue y devolver en Hoi An) |
+| 18 | Hoi An | Paso de Hai Van con easy rider desde Hue |
 | 19 | Hoi An | Clase de cocina con barca de bambú, sastre |
 | 20 | Hoi An | Playa de An Bang, Nu Eatery, noche |
 | 21 | Hoi An | **Festival de los Farolillos** |
@@ -32,7 +32,7 @@ Opción B, con Mui Ne (buggies por las dunas): Hoi An 18–20 y el 21 vuelo a Sa
 - **Sobre la marcha (1–2 días antes, por 12Go)**: buses, hoteles, cuevas, clase de cocina.
 
 ## Hai Van conduciendo vosotros
-Joel lo recomienda. Para hacerlo legal: carné A (o A2) + permiso internacional de conducir (lo da la DGT). Con el carné B solo vale hasta 50 cc. Sin eso, el seguro de viaje no cubre un accidente. Si nadie lo tiene, easy rider (~45–65 €).
+**No: easy rider (~45–65 €).** El permiso internacional español (Convenio de Ginebra de 1949) no vale en Vietnam, que solo reconoce el de Viena de 1968. Da igual tener carné A: conducir sería ilegal y el seguro puede no cubrir un accidente. (Corregido el 2026-12-28; fuentes: prensa y blogs que citan a la Embajada y a Exteriores. Confirmar en exteriores.gob.es.)
 
 ## Mapa
 - Ruta en Google Maps: https://www.google.com/maps/dir/Hanoi/Ha+Giang/Dong+Van/Meo+Vac/Tam+Coc,+Ninh+Binh/Phong+Nha/Hue/Hoi+An/Ho+Chi+Minh+City
