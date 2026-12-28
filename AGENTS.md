@@ -91,3 +91,4 @@ Avisándoles del plazo de Hang En (3 dic), los requisitos físicos, el precio y 
 ## Regla de sesiones (2026-12-19)
 - Al llegar a la 3ª autocompactación, un hook (`.claude/settings.json` + `.claude/hooks/compact-handoff.sh`) avisa a Claude para: escribir `TRASPASO-<fecha>.md`, commit+push, crear sesión nueva y **archivar** la actual.
 - **Nunca eliminar sesiones. Siempre archivar.**
+- 2026-12-28: Ha Long / Lan Ha descartado definitivamente (masificado, niebla en enero, mucho trayecto; Ninh Binh ya cubre ese paisaje). No volver a proponerlo.

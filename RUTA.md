@@ -1,7 +1,7 @@
 # Ruta nueva, al estilo Joel (2026-12-14)
 
 Sustituye a la ruta del informe `vietnam-2027-a-examen.html`, que pasa a ser solo de consulta.
-Principios: lo que dice Joel, que ya fue. Bus en vez de tren, reservar sobre la marcha (salvo Ha Giang y vuelos), Hoi An largo, sin Ha Long, sin Phu Quoc y sin Hang En (Joel: "1 o 2 cuevas").
+Principios: lo que dice Joel, que ya fue. Bus en vez de tren, reservar sobre la marcha (salvo Ha Giang y vuelos), Hoi An largo, sin Ha Long (descartado definitivamente el 2026-12-28), sin Phu Quoc y sin Hang En (Joel: "1 o 2 cuevas").
 Fijo: llegada a Hanói el 7 ene a las ~18:00; vuelo de vuelta desde Saigón el 23 ene a las 18:00. 16 noches.
 
 | Noche | Dónde | Qué |
