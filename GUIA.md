@@ -25,6 +25,7 @@ Investigación del 2026-12-05. Complementa el informe `vietnam-2027-a-examen.htm
 - **Cajeros**: VPBank es el que más se repite como sin comisión para tarjetas extranjeras, hasta 5–10 M VND por retirada *(sin confirmar, mirad la pantalla)*. TPBank ya cobra (~3 % o ~50.000 VND). Sacad cantidades grandes de una vez.
 - Cuando el cajero o el datáfono pregunte, **cobrar siempre en VND**, nunca en euros (conversión dinámica = 3–8 % más caro).
 - Tarjeta sin comisión de cambio (Revolut, Wise, N26, etc.) y una segunda de reserva en otra mochila.
+- **Euros de reserva**: ~200 € por persona en billetes de 50/100 en buen estado, solo por si falla el cajero o la tarjeta (recomendación del 2026-12-29). Lo normal, sacar dongs en Hanói el 8 de enero. Mama's: 12.720.000 VND + 765.000 de permisos = 13.485.000 VND entre los tres (~4,5 M o ~150 € por persona). Cambiar en banco o casa autorizada, no en el aeropuerto.
 - Billetes de 10.000 y 200.000, y de 20.000 y 500.000, se parecen: mirad bien al pagar. Contad el cambio siempre, sobre todo en casas de cambio del barrio antiguo (truco del conteo rápido).
 - Cambio aproximado: 1 € ≈ 30.000 VND. Truco: quitad tres ceros y dividid entre 30.
 
